@@ -1,7 +1,7 @@
 /* integrations.js — 홈페이지 서버 연동 (2026-12-09 fos-정은)
    ①챗 위젯(우하단) → /chat/api/chat (qwen3:4b) ②문의 폼 → /fcs/api/v1/inquiry ③다운로드 → /dl/GT_v1.0.zip */
 (function () {
-  var BASE = 'https://macbook-pro-54.tail1e8f41.ts.net';
+  var BASE = (function(){var q=new URLSearchParams(location.search).get('api');if(q){try{localStorage.setItem('fos_api_base',q.replace(/\/$/,''));}catch(e){}return q.replace(/\/$/,'');}var s='';try{s=localStorage.getItem('fos_api_base')||'';}catch(e){}if(s)return s;var h=location.hostname||'';if(/tail1e8f41\.ts\.net$/.test(h)||h==='localhost'||/^(\d{1,3}\.){3}\d{1,3}$/.test(h))return location.origin;return 'https://desktop-3p1n9er.tail1e8f41.ts.net';})();
   var DL = BASE + '/dl/GT_v1.0.zip';
 
   /* ── ③ 다운로드 버튼 자동 배선 ───────────────────────── */
