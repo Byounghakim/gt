@@ -80,9 +80,9 @@ a { color: inherit; }
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
   background: #fff; border-top: 1px solid rgba(0,0,0,0.08);
   box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+  padding: 12px 20px; display: flex; align-items: center; gap: 12px;
   font-family: 'Pretendard Variable', sans-serif; letter-spacing: -0.01em;
 }
-.sticky-cta-inner { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; gap: 12px; }
 .sticky-cta-txt { flex: 1; font-size: 13px; color: rgba(0,0,0,0.7); line-height: 1.4; }
 .sticky-cta-txt strong { color: #2F5D50; font-weight: 700; }
 
@@ -147,7 +147,7 @@ a { color: inherit; }
   h1[style*="font-size"] { font-size: 30px !important; line-height: 1.25 !important; }
   h2[style*="font-size"] { font-size: 24px !important; }
   body { padding-bottom: 84px; }
-  .sticky-cta-inner { padding: 10px 14px; gap: 8px; }
+  .sticky-cta-bar { padding: 10px 14px; gap: 8px; }
   .sticky-cta-txt { font-size: 12.5px !important; line-height: 1.4 !important; }
   .sticky-cta-bar .btn { padding: 10px 16px; min-height: 44px; white-space: nowrap; }
   #fos-chat { bottom: 92px !important; }
@@ -256,7 +256,7 @@ a { color: inherit; }
         <span style="font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#2F5D50;font-family:'JetBrains Mono',monospace;">Factory-OS 헬스케어 응용</span>
       </div>
       <h2 style="font-size:48px;font-weight:700;color:#2F5D50;margin:0 0 18px;letter-spacing:-0.025em;line-height:1.15;">비침습 집 안에서 도는 AI 기반<br>게임 치료사 — 6모듈.</h2>
-      <p style="font-size:18px;line-height:1.7;color:rgba(0,0,0,0.78);margin:0 0 14px;">관제소·또래평가(8847)부터 1000대 멀티관제(8842), 증상관리(8845), 전문가 연계(8846)까지. 6개 모듈이 지금 실제로 가동 중입니다. 데이터는 가정 PC 밖으로 나가지 않습니다.</p>
+      <p style="font-size:18px;line-height:1.7;color:rgba(0,0,0,0.78);margin:0 0 14px;">관제소·또래평가부터 1000대 멀티관제, 증상관리, 전문가 연계까지. 6개 모듈이 지금 실제로 가동 중입니다. 데이터는 가정 PC 밖으로 나가지 않습니다.</p>
       <p style="font-size:14px;color:rgba(0,0,0,0.55);margin:0 0 24px;font-style:italic;">아웃바운드 폴링 방식의 비침습 통신 — 방화벽을 열지 않고, 끊겨도 유실 0건.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px;">
         <span style="font-size:13px;font-weight:600;color:#2F5D50;background:#f2f0eb;padding:7px 13px;border-radius:50px;">비침습 통신</span>
@@ -321,7 +321,7 @@ a { color: inherit; }
       <div style="background:#f2f0eb;border-radius:16px;padding:32px;">
         <div style="font-size:11px;font-weight:700;color:#cba258;letter-spacing:0.18em;font-family:'JetBrains Mono',monospace;">01</div>
         <h3 style="font-size:19px;font-weight:700;color:#2F5D50;margin:12px 0;letter-spacing:-0.01em;">18개 서버 실시간 가동</h3>
-        <p style="font-size:15px;line-height:1.7;color:rgba(0,0,0,0.72);margin:0;">FCS 통합허브(8080)부터 게임치료사 6모듈(8842~8847), Historian(8830), SCAF 5모듈(8800~8880)까지. watchdog(49734)가 전 서버를 24시간 감시하고 자동 재시작합니다.</p>
+        <p style="font-size:15px;line-height:1.7;color:rgba(0,0,0,0.72);margin:0;">FCS 통합허브부터 게임치료사 6모듈, Historian, SCAF 5모듈까지. watchdog이 전 서버를 24시간 감시하고 자동 재시작합니다.</p>
       </div>
       <div style="background:#f2f0eb;border-radius:16px;padding:32px;">
         <div style="font-size:11px;font-weight:700;color:#cba258;letter-spacing:0.18em;font-family:'JetBrains Mono',monospace;">02</div>
@@ -418,7 +418,6 @@ a { color: inherit; }
 
 <!-- Section 6: Social Proof placeholder -->
 <section style="background:#1B342C;padding:72px 40px;font-family:'Pretendard Variable',sans-serif;letter-spacing:-0.01em;text-align:center;">
-  <div style="max-width:1180px;margin:0 auto;">
   <div style="font-size:12px;font-weight:700;color:#cba258;letter-spacing:0.18em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;">Live Infrastructure · 2026-06</div>
   <h2 style="font-size:36px;font-weight:700;color:#fff;margin:12px 0 18px;letter-spacing:-0.025em;">지금 이 순간도 가동 중입니다.</h2>
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;max-width:960px;margin:32px auto 0;text-align:left;">
@@ -438,7 +437,6 @@ a { color: inherit; }
       <div style="font-size:32px;font-weight:700;color:#cba258;letter-spacing:-0.02em;">4</div>
       <div style="font-size:13px;color:rgba(255,255,255,0.65);margin-top:4px;">특허 출원 (KR 특허청)</div>
     </div>
-  </div>
   </div>
 </section>
 
@@ -469,14 +467,14 @@ a { color: inherit; }
         <div class="faq-q">Q3. AI가 공정을 직접 제어하나요?</div>
         <div class="faq-chev">⌄</div>
       </div>
-      <div class="faq-answer hidden">아니요. SCAF 두뇌(8800, exaone/qwen 집 안에서 도는 AI)는 권고만 합니다. 실제 제어 결정은 SCCU 엣지 노드 + 운영자가 합니다. 이 분리가 약 만드는 회사처럼 깐깐한 환경에서 안전성을 보장합니다.</div>
+      <div class="faq-answer hidden">아니요. SCAF 두뇌는 권고만 합니다. 실제 제어 결정은 SCCU 엣지 노드 + 운영자가 합니다. 이 분리가 약 만드는 회사처럼 깐깐한 환경에서 안전성을 보장합니다.</div>
     </div>
     <div class="faq-item">
       <div class="faq-qrow" onclick="toggleFaq(this)">
         <div class="faq-q">Q4. 게임치료사는 의료 기기인가요?</div>
         <div class="faq-chev">⌄</div>
       </div>
-      <div class="faq-answer hidden">아니요. 디지털 웰빙 코칭 도구입니다. 진단·처방·치료를 대신하지 않습니다. 증상이 심각하다면 전문가 연계 모듈(8846)을 통해 실제 전문가와 연결합니다.</div>
+      <div class="faq-answer hidden">아니요. 디지털 웰빙 코칭 도구입니다. 진단·처방·치료를 대신하지 않습니다. 증상이 심각하다면 전문가 연계 모듈을 통해 실제 전문가와 연결합니다.</div>
     </div>
 
     <div style="text-align:center;margin-top:28px;">
@@ -487,12 +485,10 @@ a { color: inherit; }
 
 <!-- Section 8: CTA Strip -->
 <section style="background:#1B342C;color:#fff;padding:88px 40px;font-family:'Pretendard Variable',sans-serif;letter-spacing:-0.01em;text-align:center;">
-  <div style="max-width:1180px;margin:0 auto;">
   <div style="font-size:12px;font-weight:700;color:#cba258;letter-spacing:0.18em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;margin-bottom:14px;">Get Started</div>
   <h2 style="font-size:44px;font-weight:700;margin:0;letter-spacing:-0.025em;color:#fff;line-height:1.2;">공장에, 또는 가정에<br>먼저 이야기해 보세요.</h2>
   <p style="font-size:17px;color:rgba(255,255,255,0.7);margin:20px 0 32px;">CMXF처럼 실공장 연결부터, 게임치료사 가정 도입까지 — 30분 상담, 비용 없음, 부담 없음.</p>
   <button class="btn btn-inverted btn-xl" onclick="openContact()">무료 상담 예약 →</button>
-  </div>
 </section>
 
 <!-- Footer -->
@@ -549,17 +545,51 @@ a { color: inherit; }
     </div>
   </div>
 </section>
-<!-- DOWNLOAD [2026-12-09 fos-정은] 설치 파일 다운로드 -->
+<!-- DOWNLOAD [2026-12-09 fos-정은] 설치 파일 다운로드 · [2026-12-12 갱신] 요구사양·버전 표기 추가 (13일 파일럿) -->
 <section id="download" style="background:#f2f0eb;padding:80px 40px;font-family:'Pretendard Variable',sans-serif;letter-spacing:-0.01em;">
   <div style="max-width:900px;margin:0 auto;text-align:center;">
     <div style="font-size:12px;font-weight:700;color:#cba258;letter-spacing:0.15em;text-transform:uppercase;margin-bottom:10px;">GET STARTED</div>
     <h2 style="font-size:32px;font-weight:800;color:#1B342C;margin:0 0 12px;">지금 설치하고, 오늘부터 기록</h2>
-    <p style="font-size:15px;color:rgba(0,0,0,.65);margin:0 0 26px;">설치형 · 집 안에서 도는 AI · 저사양 PC 지원 (Windows 10 이상) · 데이터는 집안에</p>
-    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-      <a class="btn btn-filled btn-xl" href="https://desktop-3p1n9er.tail1e8f41.ts.net/dl/GT_v1.0.zip" download>설치 파일 다운로드 (v1.0 · Windows)</a>
-      <a class="btn btn-dark-outlined btn-xl" href="products.html#install-guide">설치 가이드 보기</a>
+    <p style="font-size:15px;color:rgba(0,0,0,.65);margin:0 0 24px;">설치형 · 집 안에서 도는 AI · 저사양 PC 지원 (Windows 10 이상) · 데이터는 집안에</p>
+    <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:24px;">
+      <span style="font-size:12px;font-weight:700;color:#1B342C;background:#fff;border:1px solid rgba(27,52,44,.16);border-radius:999px;padding:6px 14px;">v1.0</span>
+      <span style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);background:#fff;border:1px solid rgba(27,52,44,.16);border-radius:999px;padding:6px 14px;">빌드 2026-12-06</span>
+      <span style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);background:#fff;border:1px solid rgba(27,52,44,.16);border-radius:999px;padding:6px 14px;">4.87GB · 7,864개 파일</span>
+      <span style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);background:#fff;border:1px solid rgba(27,52,44,.16);border-radius:999px;padding:6px 14px;">Windows 10/11 64bit</span>
     </div>
-    <div style="margin-top:14px;font-size:12px;color:rgba(0,0,0,.5);font-family:'JetBrains Mono',monospace;">GT_v1.0.zip · 설치 5분 · 관리자 비밀번호는 설치 시 설정</div>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <span class="btn btn-filled btn-xl" aria-disabled="true" style="opacity:.6;cursor:not-allowed">설치 파일 — 곧 공개</span>
+      <a class="btn btn-dark-outlined btn-xl" href="install.html">설치 가이드 보기</a>
+    </div>
+    <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;text-align:left;">
+      <div style="background:#fff;border:1px solid rgba(27,52,44,.12);border-radius:14px;padding:24px;">
+        <div style="font-size:11px;font-weight:700;color:#3A7361;letter-spacing:.12em;margin-bottom:8px;">MINIMUM</div>
+        <div style="font-size:15px;font-weight:800;color:#1B342C;margin-bottom:12px;">최소 사양</div>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.9;color:rgba(0,0,0,.7);">
+          <li>Windows 10 (64bit)</li>
+          <li>메모리 4GB</li>
+          <li>저장 공간 10GB 여유</li>
+          <li>CPU 셀러론급 (저사양 2D 모드)</li>
+          <li>웹캠 마이크</li>
+        </ul>
+      </div>
+      <div style="background:#fff;border:1px solid rgba(27,52,44,.12);border-radius:14px;padding:24px;">
+        <div style="font-size:11px;font-weight:700;color:#cba258;letter-spacing:.12em;margin-bottom:8px;">RECOMMENDED</div>
+        <div style="font-size:15px;font-weight:800;color:#1B342C;margin-bottom:12px;">권장 사양</div>
+        <ul style="margin:0;padding-left:18px;font-size:13.5px;line-height:1.9;color:rgba(0,0,0,.7);">
+          <li>Windows 11</li>
+          <li>메모리 8GB 이상</li>
+          <li>저장 공간 15GB 여유</li>
+          <li>CPU 4코어 이상</li>
+          <li>전용 고성능 마이크 + 웹캠</li>
+        </ul>
+      </div>
+    </div>
+    <div style="margin-top:16px;font-size:12px;color:rgba(0,0,0,.5);font-family:'JetBrains Mono',monospace;">GT_v1.0.zip · 설치 10분 · 관리자 비밀번호는 설치 시 설정 · 부모 QR 연결 별도 1분</div>
+    <details style="margin-top:8px;font-size:12px;color:rgba(0,0,0,.5);">
+      <summary style="cursor:pointer;font-family:'JetBrains Mono',monospace;">파일 체크섬 (SHA256)</summary>
+      <div style="font-family:'JetBrains Mono',monospace;word-break:break-all;margin-top:8px;">ec0b8618f4bb8e025eab3605ec324d8562c0db0c997599dfabe1168cceb77814</div>
+    </details>
   </div>
 </section>
 <footer style="background:#1B342C;color:#fff;padding:56px 40px 32px;font-family:'Pretendard Variable',sans-serif;letter-spacing:-0.01em;">
@@ -605,10 +635,8 @@ a { color: inherit; }
 
 <!-- Sticky CTA Bar -->
 <div class="sticky-cta-bar">
-  <div class="sticky-cta-inner">
-    <div class="sticky-cta-txt">처음이신가요? <strong>30분 무료 진단</strong>으로 시작해 보세요.</div>
-    <button class="btn btn-filled" onclick="openContact()">무료 상담 예약</button>
-  </div>
+  <div class="sticky-cta-txt">처음이신가요? <strong>30분 무료 진단</strong>으로 시작해 보세요.</div>
+  <button class="btn btn-filled" onclick="openContact()">무료 상담 예약</button>
 </div>
 
 <!-- Contact Modal -->
