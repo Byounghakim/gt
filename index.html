@@ -558,9 +558,10 @@ a { color: inherit; }
       <span style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);background:#fff;border:1px solid rgba(27,52,44,.16);border-radius:999px;padding:6px 14px;">Windows 10/11 64bit</span>
     </div>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
-      <span class="btn btn-filled btn-xl" aria-disabled="true" style="opacity:.6;cursor:not-allowed">설치 파일 — 곧 공개</span>
+      <span class="btn btn-filled btn-xl" role="button" tabindex="0" aria-disabled="true" style="opacity:.65;cursor:pointer" onclick="document.getElementById('dlSoon').style.display='block';" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">설치 파일 — 곧 공개</span>
       <a class="btn btn-dark-outlined btn-xl" href="install.html">설치 가이드 보기</a>
     </div>
+    <div id="dlSoon" style="display:none;text-align:center;margin-top:12px;font-size:13.5px;color:#1B342C;line-height:1.6">출시 준비 중입니다. 오픈 알림을 신청해 주세요. <button type="button" onclick="openContact()" style="border:1px solid #2F5D50;background:#fff;color:#2F5D50;border-radius:8px;padding:5px 12px;margin-left:6px;font-weight:700;cursor:pointer">문의·알림 신청</button></div>
     <div style="margin-top:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;text-align:left;">
       <div style="background:#fff;border:1px solid rgba(27,52,44,.12);border-radius:14px;padding:24px;">
         <div style="font-size:11px;font-weight:700;color:#3A7361;letter-spacing:.12em;margin-bottom:8px;">MINIMUM</div>
